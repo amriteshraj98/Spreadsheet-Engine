@@ -2,8 +2,8 @@
 
 A lightweight, high-performance spreadsheet application built with React. This engine supports real-time formula evaluation, cell dependencies, and circular reference detection.
 
-![Spreadsheet Demo](https://spreadsheet-engine.vercel.app/) 
-*(Note: Replace with actual screenshot URL if available)*
+[🌐 Spreadsheet Live ](https://spreadsheet-engine.vercel.app/) 
+
 
 ## 🚀 Features
 
